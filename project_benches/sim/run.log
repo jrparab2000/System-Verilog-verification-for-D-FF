@@ -1,0 +1,693 @@
+QuestaSim-64 qrun 2021.2_1 Utility 2021.05 May 15 2021
+Start time: 15:16:49 on Nov 02,2025
+qrun -64 -gui -sv_seed 5 -onfinish stop -l run.log -f list.f -do "set iterationLimit 140000; set NoQuitOnFinish 1; onbreak {resume}; do wave.do; run -all;" -top top_tb 
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 15:16:49 on Nov 02,2025
+vlog -64 ../rtl/dff.sv ../../verification_ip/interface_packages/agent1/src/dff_if.sv ../../verification_ip/interface_packages/agent1/agent1_pkg.sv ../../verification_ip/environment_packages/environment_pkg.sv ../tb/top_tb.sv -work qrun.out/work -csession=incr -writesessionid "+qrun.out/top_dus" -statslog qrun.out/stats_log 
+-- Skipping ../rtl/dff.sv
+-- Skipping ../../verification_ip/interface_packages/agent1/src/dff_if.sv
+-- Compiling package agent1_pkg
+-- Compiling package environment_pkg
+-- Importing package agent1_pkg
+-- Compiling module top_tb
+-- Importing package environment_pkg
+
+Top level modules:
+	top_tb
+End time: 15:16:49 on Nov 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+QuestaSim-64 vopt 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 15:16:49 on Nov 02,2025
+vopt top_tb -work qrun.out/work "+acc" -statslog qrun.out/stats_log -o qrun_opt_1 
+
+Top level modules:
+	top_tb
+
+Analyzing design...
+-- Loading module top_tb
+-- Importing package agent1_pkg
+-- Importing package environment_pkg
+-- Loading interface dff_if
+-- Loading module dff
+Incremental compilation check found 3 design-units (out of 6) may be reused.
+Optimizing 3 design-units (inlining 0/3 module instances):
+-- Optimizing package agent1_pkg(fast)
+-- Optimizing package environment_pkg(fast)
+-- Optimizing module top_tb(fast)
+Optimized design name is qrun_opt_1
+End time: 15:16:49 on Nov 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+# Reading pref.tcl
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim -64 -sv_seed 5 -onfinish stop -lib qrun.out/work -wlf vsim.wlf -gui -do "set iterationLimit 140000; set NoQuitOnFinish 1; onbreak {resume}; do wave.do; run -all;" -statslog qrun.out/stats_log qrun_opt_1 -appendlog -l run.log 
+# Start time: 15:16:55 on Nov 02,2025
+# Loading sv_std.std
+# Loading work.dff_if(fast)
+# Loading work.agent1_pkg(fast)
+# Loading work.environment_pkg(fast)
+# Loading work.top_tb(fast)
+# Loading work.dff_if(fast__2)
+# Loading work.dff(fast)
+# set iterationLimit 140000
+# 140000
+#  set NoQuitOnFinish 1
+# 1
+#  onbreak {resume}
+#  Warning: onbreak command for use within macro
+#  do wave.do
+#  run -all
+# [AGN] driver created
+# [AGN] monitor created
+# [env] agent created
+# [env] scoreboard created
+# [TEST] environment created
+# [TEST] generator created
+# [agent] Running
+# [DRV] Running
+# [Moni] Running
+# [SCRB] Running
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 1 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 1
+# [DRV] | DIN = 1 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 1
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# [GEN] | DIN = 0 | DOUT = 0
+# writen to dut
+# [SCRB] got from generator
+# [MONI] | DIN = 0 | DOUT = 0
+# [DRV] | DIN = 0 | DOUT = 0
+# [SCRB] got from monitor
+# ** Note: $finish    : ../tb/top_tb.sv(39)
+#    Time: 2105 ns  Iteration: 4  Instance: /top_tb
+# Break in Module top_tb at ../tb/top_tb.sv line 39
+# 
+# End time: 15:17:20 on Nov 02,2025, Elapsed time: 0:00:25
+# Errors: 0, Warnings: 0
+# *** Summary *********************************************
+#     qrun: Errors:   0, Warnings:   0
+#     vlog: Errors:   0, Warnings:   0
+#     vopt: Errors:   0, Warnings:   0
+#     vsim: Errors:   0, Warnings:   0
+#   Totals: Errors:   0, Warnings:   0

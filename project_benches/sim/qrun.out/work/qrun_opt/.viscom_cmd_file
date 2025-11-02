@@ -1,0 +1,1 @@
+/opt/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 1130784 top_tb -work qrun.out/work -debug +designfile+design.bin -statslog qrun.out/stats_log -o qrun_opt
